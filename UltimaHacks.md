@@ -14,4 +14,7 @@
   * web-based viewer / editor
   * interactive debugger
 * cheat / debug screen to view and edit timers (GAMETIMx.DAT)
+* programmatic stuffing of item(s) into the Target feature
+  * to make the auto-key feature user-friendlier
+  * to facilitate an auto-feed-party feature
 * display charge level of magic wands: "magic wand (***)", "magic wand (spent)"
