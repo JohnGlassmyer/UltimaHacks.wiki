@@ -19,5 +19,5 @@
   * to facilitate an auto-feed-party feature
 * weapon and armor durability
   * green-yellow-red solid-dashed-dotted outlines around items, toggleable
-  * show durability (and charge level of magic wands): "magic wand (***)", "magic wand (spent)", "sword (****)", "sword (broken)"
+  * show durability (and charge level of magic wands): "magic wand (xxx)", "magic wand (spent)", "sword (xxxx)", "sword (broken)"
   * repair mechanism would probably need to be in usecode
